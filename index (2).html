@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ROVA — Party on the Move</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;800&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ── Custom Cursor ──────────────────────────────────── -->
+    <div class="cursor" id="cursor"></div>
+
+
+    <!-- ================================================================
+         NAVIGATION
+    ================================================================ -->
+    <nav id="main-nav">
+
+        <a href="#" class="logo" onclick="showPage('home', this)">
+            RO<span>VA</span>
+        </a>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#" onclick="showPage('home', this)"    class="active" data-page="home">Home</a></li>
+            <li><a href="#" onclick="showPage('trips', this)"              data-page="trips">Trips</a></li>
+            <li><a href="#" onclick="showPage('past', this)"               data-page="past">Past Trips</a></li>
+            <li><a href="#" onclick="showPage('suggest', this)"            data-page="suggest">Suggest</a></li>
+            <li><a href="#" onclick="showPage('about', this)"              data-page="about">About</a></li>
+            <li><a href="#" onclick="showPage('contact', this)"            data-page="contact">Contact</a></li>
+        </ul>
+
+        <button class="nav-cta" onclick="showPage('trips', null)">Book a Spot</button>
+
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </nav>
+
+
+    <!-- ================================================================
+         PAGE: HOME
+    ================================================================ -->
+    <div class="page active" id="page-home">
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-img"></div>
+            <div class="hero-noise"></div>
+
+            <div class="hero-tag">🇰🇪 University Party Travel — Kenya</div>
+
+            <h1>
+                PARTY<br>
+                <span class="y">ON THE</span><br>
+                <span class="o">MOVE.</span>
+            </h1>
+
+            <p class="hero-sub">
+                Tired of the same bars every Friday? We load up, hit the road,
+                and take the night somewhere new. All-inclusive. Just show up.
+            </p>
+
+            <div class="hero-actions">
+                <button class="btn-primary" onclick="showPage('trips', null)">
+                    See Upcoming Trips
+                </button>
+                <button
+                    class="btn-ghost"
+                    onclick="document.getElementById('home-how').scrollIntoView({ behavior: 'smooth' })"
+                >
+                    How it works ↓
+                </button>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <div class="stat-num">12+</div>
+                    <div class="stat-label">Trips Done</div>
+                </div>
+                <div>
+                    <div class="stat-num">300+</div>
+                    <div class="stat-label">Students Moved</div>
+                </div>
+                <div>
+                    <div class="stat-num">8+</div>
+                    <div class="stat-label">Destinations</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ticker -->
+        <div class="ticker-wrap">
+            <div class="ticker">
+                <span>NEXT TRIP: NAIVASHA</span><span class="dot">★</span>
+                <span>TRANSPORT INCLUDED</span><span class="dot">★</span>
+                <span>ENTRY INCLUDED</span><span class="dot">★</span>
+                <span>BOOK VIA MPESA</span><span class="dot">★</span>
+                <span>LIMITED SEATS ONLY</span><span class="dot">★</span>
+                <span>SAFE SOBER DRIVER</span><span class="dot">★</span>
+                <!-- Duplicate for seamless loop -->
+                <span>NEXT TRIP: NAIVASHA</span><span class="dot">★</span>
+                <span>TRANSPORT INCLUDED</span><span class="dot">★</span>
+                <span>ENTRY INCLUDED</span><span class="dot">★</span>
+                <span>BOOK VIA MPESA</span><span class="dot">★</span>
+                <span>LIMITED SEATS ONLY</span><span class="dot">★</span>
+                <span>SAFE SOBER DRIVER</span><span class="dot">★</span>
+            </div>
+        </div>
+
+        <!-- How It Works -->
+        <section class="section how-bg reveal" id="home-how">
+            <div class="section-label">// The process</div>
+            <h2 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,5.5vw,5rem);line-height:1;margin-bottom:2.5rem;">
+                How ROVA<br>Works
+            </h2>
+
+            <div class="steps">
+
+                <div class="step">
+                    <div class="step-num">01</div>
+                    <img
+                        class="step-photo"
+                        src="https://images.unsplash.com/photo-1556035511-3168381ea4d4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGNsdWJ8ZW58MHx8MHx8fDA%3D"
+                        alt="Scout the spot"
+                    />
+                    <h3>We Scout the Spot</h3>
+                    <p>
+                        Our team finds the best venues beyond your usual campus spots —
+                        clubs, rooftops, beach bars, lakeside events.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <div class="step-num">02</div>
+                    <img
+                        class="step-photo"
+                        src="https://images.unsplash.com/photo-1649433391719-2e784576d044?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Ym9va2luZ3xlbnwwfHwwfHx8MA%3D%3D"
+                        alt="Book your seat"
+                    />
+                    <h3>Book Your Seat</h3>
+                    <p>
+                        Pay via M-Pesa. One flat price covers your seat on the van
+                        and entry to the venue. Zero hidden costs.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <div class="step-num">03</div>
+                    <img
+                        class="step-photo"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS4O2LU6vPPZLcdDInBCjwyneDBmo8V0zCVA&s"
+                        alt="Roll out"
+                    />
+                    <h3>We Roll Out</h3>
+                    <p>
+                        Show up at the meetpoint. Hop in. Sober driver on deck —
+                        you just vibe, we handle the road.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <div class="step-num">04</div>
+                    <img
+                        class="step-photo"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyrv3VqeXI4SpTEBT4aUZDi1AwT0JyhLQloeZO7RDmKA&s"
+                        alt="Experience the night"
+                    />
+                    <h3>Experience the Night</h3>
+                    <p>
+                        New venue, new crowd, same squad. We bring you back safely
+                        at an agreed time. Every single time.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Featured Trips Preview -->
+        <section class="section reveal">
+            <div class="section-label">// Coming up</div>
+            <h2 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,5.5vw,5rem);line-height:1;margin-bottom:2rem;">
+                Next Stops
+            </h2>
+
+            <div class="trips-grid" style="padding:0;">
+
+                <!-- Naivasha -->
+                <div class="trip-card" onclick="openTripModal('naivasha')">
+                    <div class="trip-card-img-wrap">
+                        <img
+                            class="trip-card-img"
+                            src="https://ecoadventuresafaris.com/wp-content/uploads/2021/09/Lake-Nakuru-National-Park1.jpg"
+                            alt="Lake Naivasha Kenya"
+                        />
+                        <span class="trip-badge badge-soon">Filling Fast</span>
+                    </div>
+                    <div class="trip-card-body">
+                        <div class="trip-dest">NAIVASHA</div>
+                        <div class="trip-dates">
+                            DEPART <span>SAT 17 MAY</span> → RETURN <span>SUN 18 MAY</span>
+                        </div>
+                        <div class="trip-row">
+                            <div class="trip-price">
+                                KSh 2,500
+                                <small>transport + entry</small>
+                            </div>
+                            <div class="seats-info">
+                                <div class="seats-count">8 seats left</div>
+                                <div class="seats-bar">
+                                    <div class="seats-fill" style="width:73%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="trip-card-btn">View & Reserve →</button>
+                    </div>
+                </div>
+
+                <!-- Thika -->
+                <div class="trip-card" onclick="openTripModal('thika')">
+                    <div class="trip-card-img-wrap">
+                        <img
+                            class="trip-card-img"
+                            src="https://antonytrivet.co.ke/wp-content/uploads/2024/06/Kenyan-Travels-Documentary-Storyteller-By-Antony-Trivet-Safaris-Phjotography-9.jpg"
+                            alt="Fourteen Falls Thika Kenya"
+                        />
+                        <span class="trip-badge badge-open">Open</span>
+                    </div>
+                    <div class="trip-card-body">
+                        <div class="trip-dest">THIKA</div>
+                        <div class="trip-dates">
+                            DEPART <span>SAT 31 MAY</span> → RETURN <span>SUN 1 JUN</span>
+                        </div>
+                        <div class="trip-row">
+                            <div class="trip-price">
+                                KSh 2,000
+                                <small>transport + entry</small>
+                            </div>
+                            <div class="seats-info">
+                                <div class="seats-count">12 seats left</div>
+                                <div class="seats-bar">
+                                    <div class="seats-fill" style="width:14%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="trip-card-btn">View & Reserve →</button>
+                    </div>
+                </div>
+
+                <!-- Nakuru -->
+                <div class="trip-card" onclick="openTripModal('nakuru')">
+                    <div class="trip-card-img-wrap">
+                        <img
+                            class="trip-card-img"
+                            src="https://10bestplaces.net/wp-content/uploads/2024/03/culture-mambo.jpg"
+                            alt="Lake Nakuru National Park Kenya"
+                        />
+                        <span class="trip-badge badge-sold">Sold Out</span>
+                    </div>
+                    <div class="trip-card-body">
+                        <div class="trip-dest">NAKURU</div>
+                        <div class="trip-dates">
+                            DEPART <span>SAT 10 MAY</span> → RETURN <span>SUN 11 MAY</span>
+                        </div>
+                        <div class="trip-row">
+                            <div class="trip-price" style="color:#444">
+                                KSh 3,000
+                                <small>transport + entry</small>
+                            </div>
+                            <div class="seats-info">
+                                <div class="seats-count" style="color:#444">0 seats left</div>
+                                <div class="seats-bar">
+                                    <div class="seats-fill" style="width:100%;background:#2a2a2a"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="trip-card-btn" disabled>Sold Out</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div style="margin-top:2rem; text-align:center;">
+                <button class="btn-ghost" onclick="showPage('trips', null)">
+                    View All Trips →
+                </button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-brand">
+                <a href="#" class="logo" onclick="showPage('home', null)">RO<span>VA</span></a>
+                <p>Kenyan university students deserve better nights. We make them happen — on the road.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul>
+                    <li><a href="#" onclick="showPage('trips', null)">Upcoming Trips</a></li>
+                    <li><a href="#" onclick="showPage('past', null)">Past Trips</a></li>
+                    <li><a href="#" onclick="showPage('suggest', null)">Suggest a Destination</a></li>
+                    <li><a href="#" onclick="showPage('about', null)">About ROVA</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="https://wa.me/254729270813" target="_blank">WhatsApp Us</a></li>
+                    <li><a href="https://instagram.com/rova.ke" target="_blank">Instagram @rova.ke</a></li>
+                    <li><a href="#" onclick="showPage('contact', null)">Contact Page</a></li>
+                </ul>
+            </div>
+        </footer>
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2025 ROVA. Made for Kenyan students.</span>
+            <span class="footer-copy">Party on the move 🇰🇪</span>
+        </div>
+
+    </div><!-- /page-home -->
+
+
+    <!-- ================================================================
+         PAGE: TRIPS
+    ================================================================ -->
+    <div class="page" id="page-trips">
+
+        <div class="trips-hero">
+            <div class="section-label">// All upcoming events</div>
+            <h1>UPCOMING<br><span style="color:var(--yellow)">TRIPS</span></h1>
+            <p>Book early. Spots fill up fast and we don't do waitlists.</p>
+            <div class="trips-filter">
+                <button class="filter-btn active" onclick="filterTrips('all', this)">All</button>
+                <button class="filter-btn" onclick="filterTrips('open', this)">Available</button>
+                <button class="filter-btn" onclick="filterTrips('soon', this)">Filling Fast</button>
+                <button class="filter-btn" onclick="filterTrips('sold', this)">Sold Out</button>
+            </div>
+        </div>
+
+        <div class="trips-grid" id="trips-grid">
+
+            <!-- Naivasha -->
+            <div class="trip-card" data-status="soon" onclick="openTripModal('naivasha')">
+                <div class="trip-card-img-wrap">
+                    <img
+                        class="trip-card-img"
+                        src="https://ecoadventuresafaris.com/wp-content/uploads/2021/09/Lake-Nakuru-National-Park1.jpg"
+                        alt="Lake Naivasha Kenya"
+                    />
+                    <span class="trip-badge badge-soon">Filling Fast</span>
+                </div>
+                <div class="trip-card-body">
+                    <div class="trip-dest">NAIVASHA</div>
+                    <div class="trip-dates">
+                        DEPART <span>SAT 17 MAY</span> → RETURN <span>SUN 18 MAY</span>
+                    </div>
+                    <div class="trip-row">
+                        <div class="trip-price">KSh 2,500<small>transport + entry</small></div>
+                        <div class="seats-info">
+                            <div class="seats-count">8 seats left</div>
+                            <div class="seats-bar"><div class="seats-fill" style="width:73%"></div></div>
+                        </div>
+                    </div>
+                    <button class="trip-card-btn">View & Reserve →</button>
+                </div>
+            </div>
+
+            <!-- Thika -->
+            <div class="trip-card" data-status="open" onclick="openTripModal('thika')">
+                <div class="trip-card-img-wrap">
+                    <img
+                        class="trip-card-img"
+                        src="https://antonytrivet.co.ke/wp-content/uploads/2024/06/Kenyan-Travels-Documentary-Storyteller-By-Antony-Trivet-Safaris-Phjotography-9.jpg""
+                        alt="Fourteen Falls Thika Kenya"
+                    />
+                    <span class="trip-badge badge-open">Open</span>
+                </div>
+                <div class="trip-card-body">
+                    <div class="trip-dest">THIKA</div>
+                    <div class="trip-dates">
+                        DEPART <span>SAT 31 MAY</span> → RETURN <span>SUN 1 JUN</span>
+                    </div>
+                    <div class="trip-row">
+                        <div class="trip-price">KSh 2,000<small>transport + entry</small></div>
+                        <div class="seats-info">
+                            <div class="seats-count">12 seats left</div>
+                            <div class="seats-bar"><div class="seats-fill" style="width:14%"></div></div>
+                        </div>
+                    </div>
+                    <button class="trip-card-btn">View & Reserve →</button>
+                </div>
+            </div>
+
+            <!-- Kisumu -->
+            <div class="trip-card" data-status="open" onclick="openTripModal('kisumu')">
+                <div class="trip-card-img-wrap">
+                    <img
+                        class="trip-card-img"
+                        src="https://i0.wp.com/smartnomadkenya.com/wp-content/uploads/2023/12/pexels-magda-ehlers-1189261-1.jpg?w=1280&ssl=1"
+                        alt="Kisumu Port Lake Victoria Kenya"
+                    />
+                    <span class="trip-badge badge-open">Open</span>
+                </div>
+                <div class="trip-card-body">
+                    <div class="trip-dest">KISUMU</div>
+                    <div class="trip-dates">
+                        DEPART <span>FRI 13 JUN</span> → RETURN <span>SUN 15 JUN</span>
+                    </div>
+                    <div class="trip-row">
+                        <div class="trip-price">KSh 4,500<small>transport + entry + hotel</small></div>
+                        <div class="seats-info">
+                            <div class="seats-count">14 seats left</div>
+                            <div class="seats-bar"><div class="seats-fill" style="width:0%"></div></div>
+                        </div>
+                    </div>
+                    <button class="trip-card-btn">View & Reserve →</button>
+                </div>
+            </div>
+
+            <!-- Nakuru (Sold Out) -->
+            <div class="trip-card" data-status="sold" onclick="openTripModal('nakuru')">
+                <div class="trip-card-img-wrap">
+                    <img
+                        class="trip-card-img"
+                        src="https://10bestplaces.net/wp-content/uploads/2024/03/culture-mambo.jpg"
+                        alt="Lake Nakuru National Park Kenya"
+                    />
+                    <span class="trip-badge badge-sold">Sold Out</span>
+                </div>
+                <div class="trip-card-body">
+                    <div class="trip-dest">NAKURU</div>
+                    <div class="trip-dates">
+                        DEPART <span>SAT 10 MAY</span> → RETURN <span>SUN 11 MAY</span>
+                    </div>
+                    <div class="trip-row">
+                        <div class="trip-price" style="color:#444">KSh 3,000<small>transport + entry</small></div>
+                        <div class="seats-info">
+                            <div class="seats-count" style="color:#444">0 seats left</div>
+                            <div class="seats-bar"><div class="seats-fill" style="width:100%;background:#2a2a2a"></div></div>
+                        </div>
+                    </div>
+                    <button class="trip-card-btn" disabled>Sold Out — Notify Me</button>
+                </div>
+            </div>
+
+        </div><!-- /trips-grid -->
+
+        <footer>
+            <div class="footer-brand">
+                <a href="#" class="logo" onclick="showPage('home', null)">RO<span>VA</span></a>
+                <p>Party on the move. Kenya's student travel collective.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul>
+                    <li><a href="#" onclick="showPage('home', null)">Home</a></li>
+                    <li><a href="#" onclick="showPage('past', null)">Past Trips</a></li>
+                    <li><a href="#" onclick="showPage('suggest', null)">Suggest</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="https://wa.me/254729270813" target="_blank">WhatsApp</a></li>
+                    <li><a href="https://instagram.com/rova.ke" target="_blank">Instagram</a></li>
+                </ul>
+            </div>
+        </footer>
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2025 ROVA.</span>
+            <span class="footer-copy">Party on the move 🇰🇪</span>
+        </div>
+
+    </div><!-- /page-trips -->
+
+
+    <!-- ================================================================
+         PAGE: PAST TRIPS
+    ================================================================ -->
+    <div class="page" id="page-past">
+
+        <div class="past-hero">
+            <div class="section-label">// The archives</div>
+            <h1>WHERE WE'VE<br><span style="color:var(--yellow)">BEEN</span></h1>
+            <p style="color:#666; font-size:.9rem; margin-top:.8rem;">
+                Every trip tells a story. Here's ours so far.
+            </p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img class="gallery-img"
+                    src="https://i0.wp.com/thelandofwanderlust.com/wp-content/uploads/2025/12/Nightlife-at-Bamburi-Beach-Mombasa.jpg?resize=1024%2C573&ssl=1"
+                    alt="Mombasa Party"
+                />
+                <div class="gallery-caption">
+                    <h4>MOMBASA NITE</h4>
+                    <p>March 2025 · 28 Attendees</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img class="gallery-img"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEWWcs7gWpF-A-oJd1k0ewuVGDsBRzZgvkPg&s"
+                    alt="Nakuru"
+                />
+                <div class="gallery-caption">
+                    <h4>NAKURU ROOFTOP</h4>
+                    <p>Feb 2025 · 18 Attendees</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img class="gallery-img"
+                    src="https://easternvacations-kenya.com/wp-content/uploads/2023/09/Lake-naivasha-resort-main.jpg"
+                    alt="Naivasha"
+                />
+                <div class="gallery-caption">
+                    <h4>NAIVASHA LAKESIDE</h4>
+                    <p>Jan 2025 · 22 Attendees</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img class="gallery-img"
+                    src="https://adequatesafaris.com/wp-content/uploads/2026/02/14-falls.jpg"
+                    alt="Thika Falls"
+                />
+                <div class="gallery-caption">
+                    <h4>THIKA FALLS FEST</h4>
+                    <p>Dec 2024 · 16 Attendees</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img class="gallery-img"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8imKT0m2rwW2zDPD0HGNuMh7Zw-MyYv5oRQ&s"
+                    alt="Kisumu"
+                />
+                <div class="gallery-caption">
+                    <h4>KISUMU LAKESIDE</h4>
+                    <p>Nov 2024 · 24 Attendees</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img class="gallery-img"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxAInDB5o7A0dEziLUSR5ezlVYRYHKx3Ofzg&s"
+                    alt="Eldoret"
+                />
+                <div class="gallery-caption">
+                    <h4>ELDORET CAMPUS HOP</h4>
+                    <p>Oct 2024 · 20 Attendees</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img class="gallery-img"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqkzALfUkwXT5CG5KGshPPayLmnlBSIJ1qEg&s"
+                    alt="Malindi"
+                />
+                <div class="gallery-caption">
+                    <h4>MALINDI BEACH RAVE</h4>
+                    <p>Sep 2024 · 30 Attendees</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img class="gallery-img"
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Lake_Naivasha_Shoreline.jpg/640px-Lake_Naivasha_Shoreline.jpg"
+                    alt="Nyeri"
+                />
+                <div class="gallery-caption">
+                    <h4>NYERI HIGHLANDS</h4>
+                    <p>Aug 2024 · 14 Attendees</p>
+                </div>
+            </div>
+
+        </div><!-- /gallery-grid -->
+
+        <!-- Trip Log -->
+        <div class="past-trips-list">
+            <div class="section-label" style="padding-top:1rem;">// Trip log</div>
+            <h2 style="font-family:'Bebas Neue',sans-serif;font-size:2.5rem;letter-spacing:2px;margin-bottom:1.5rem;">
+                Full History
+            </h2>
+
+            <div class="past-trip-row">
+                <div class="past-trip-info">
+                    <h3>MOMBASA</h3>
+                    <p>28–30 MAR 2025 · Club Billionaire + Beach Party</p>
+                </div>
+                <div class="past-trip-meta">
+                    <div class="attendees">28</div>
+                    <div class="att-label">Riders</div>
+                    <div class="past-trip-rating">
+                        <span class="star">★</span><span class="star">★</span>
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="past-trip-row">
+                <div class="past-trip-info">
+                    <h3>NAKURU</h3>
+                    <p>15–16 FEB 2025 · Rooftop Bar + Safari Night Drive</p>
+                </div>
+                <div class="past-trip-meta">
+                    <div class="attendees">18</div>
+                    <div class="att-label">Riders</div>
+                    <div class="past-trip-rating">
+                        <span class="star">★</span><span class="star">★</span>
+                        <span class="star">★</span><span class="star">★</span>
+                        <span class="star empty">★</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="past-trip-row">
+                <div class="past-trip-info">
+                    <h3>NAIVASHA</h3>
+                    <p>18–19 JAN 2025 · Lake Naivasha Resort + DJ Night</p>
+                </div>
+                <div class="past-trip-meta">
+                    <div class="attendees">22</div>
+                    <div class="att-label">Riders</div>
+                    <div class="past-trip-rating">
+                        <span class="star">★</span><span class="star">★</span>
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="past-trip-row">
+                <div class="past-trip-info">
+                    <h3>THIKA</h3>
+                    <p>14 DEC 2024 · Thika Sports Club NYE Pre-Party</p>
+                </div>
+                <div class="past-trip-meta">
+                    <div class="attendees">16</div>
+                    <div class="att-label">Riders</div>
+                    <div class="past-trip-rating">
+                        <span class="star">★</span><span class="star">★</span>
+                        <span class="star">★</span><span class="star">★</span>
+                        <span class="star empty">★</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="past-trip-row">
+                <div class="past-trip-info">
+                    <h3>KISUMU</h3>
+                    <p>22–24 NOV 2024 · Lakeside Club + Sunset Cruise</p>
+                </div>
+                <div class="past-trip-meta">
+                    <div class="attendees">24</div>
+                    <div class="att-label">Riders</div>
+                    <div class="past-trip-rating">
+                        <span class="star">★</span><span class="star">★</span>
+                        <span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- /past-trips-list -->
+
+        <footer>
+            <div class="footer-brand">
+                <a href="#" class="logo" onclick="showPage('home', null)">RO<span>VA</span></a>
+                <p>Party on the move. Kenya's student travel collective.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul>
+                    <li><a href="#" onclick="showPage('trips', null)">Upcoming Trips</a></li>
+                    <li><a href="#" onclick="showPage('suggest', null)">Suggest</a></li>
+                    <li><a href="#" onclick="showPage('about', null)">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="https://wa.me/254729270813" target="_blank">WhatsApp</a></li>
+                    <li><a href="https://instagram.com/rova.ke" target="_blank">Instagram</a></li>
+                </ul>
+            </div>
+        </footer>
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2025 ROVA.</span>
+            <span class="footer-copy">Party on the move 🇰🇪</span>
+        </div>
+
+    </div><!-- /page-past -->
+
+
+    <!-- ================================================================
+         PAGE: SUGGEST
+    ================================================================ -->
+    <div class="page" id="page-suggest">
+
+        <div class="suggest-hero">
+            <div class="section-label">// Community voice</div>
+            <h1>SUGGEST A<br><span style="color:var(--yellow)">DESTINATION</span></h1>
+            <p style="color:#666; font-size:.9rem; margin-top:.8rem;">
+                Got a spot in mind? Drop it. The community votes. We make it happen.
+            </p>
+        </div>
+
+        <div class="suggest-body">
+
+            <!-- Form Side -->
+            <div class="suggest-form-side">
+                <div class="section-label" style="margin-bottom:1.5rem;">// Submit your idea</div>
+                <form onsubmit="handleSuggest(event)">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" placeholder="e.g. Brian K." required />
+                        </div>
+                        <div class="form-group">
+                            <label>University</label>
+                            <input type="text" placeholder="UoN, JKUAT, KU..." required />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Destination / Venue</label>
+                        <input type="text" placeholder="e.g. Diani Beach, Club X in Kisumu..." required />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Trip Type</label>
+                        <select>
+                            <option value="">Select a vibe...</option>
+                            <option>Club Night</option>
+                            <option>Beach / Lakeside Party</option>
+                            <option>Rooftop Event</option>
+                            <option>Festival / Concert</option>
+                            <option>Weekend Getaway</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Why should we go?</label>
+                        <textarea placeholder="Sell us on it — what makes this spot special?"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Best time to go</label>
+                        <input type="text" placeholder="e.g. June long weekend, public holidays..." />
+                    </div>
+
+                    <button type="submit" class="btn-orange" id="suggest-btn">
+                        Drop the Suggestion →
+                    </button>
+
+                </form>
+            </div>
+
+            <!-- Voting Side -->
+            <div class="suggest-info-side">
+                <div class="section-label" style="margin-bottom:1.5rem;">// Community votes</div>
+
+                <div class="top-suggestions">
+                    <h3>Top Suggestions</h3>
+
+                    <div class="suggestion-item">
+                        <div>
+                            <div class="sug-dest">DIANI BEACH</div>
+                            <div class="sug-by">by Amina W. · UoN</div>
+                        </div>
+                        <div class="sug-votes">
+                            <div class="vote-count">47</div>
+                            <button class="vote-btn" onclick="vote(this)">↑ Vote</button>
+                        </div>
+                    </div>
+
+                    <div class="suggestion-item">
+                        <div>
+                            <div class="sug-dest">MALINDI</div>
+                            <div class="sug-by">by Kevin O. · JKUAT</div>
+                        </div>
+                        <div class="sug-votes">
+                            <div class="vote-count">31</div>
+                            <button class="vote-btn" onclick="vote(this)">↑ Vote</button>
+                        </div>
+                    </div>
+
+                    <div class="suggestion-item">
+                        <div>
+                            <div class="sug-dest">ELDORET</div>
+                            <div class="sug-by">by Faith M. · MKU</div>
+                        </div>
+                        <div class="sug-votes">
+                            <div class="vote-count">28</div>
+                            <button class="vote-btn" onclick="vote(this)">↑ Vote</button>
+                        </div>
+                    </div>
+
+                    <div class="suggestion-item">
+                        <div>
+                            <div class="sug-dest">KAKAMEGA</div>
+                            <div class="sug-by">by Dennis R. · Maseno</div>
+                        </div>
+                        <div class="sug-votes">
+                            <div class="vote-count">19</div>
+                            <button class="vote-btn" onclick="vote(this)">↑ Vote</button>
+                        </div>
+                    </div>
+
+                    <div class="suggestion-item">
+                        <div>
+                            <div class="sug-dest">NYERI</div>
+                            <div class="sug-by">by Cynthia A. · KU</div>
+                        </div>
+                        <div class="sug-votes">
+                            <div class="vote-count">14</div>
+                            <button class="vote-btn" onclick="vote(this)">↑ Vote</button>
+                        </div>
+                    </div>
+
+                </div><!-- /top-suggestions -->
+
+                <div style="margin-top:2.5rem; padding:1.5rem; border:1px solid var(--border); background:var(--gray2);">
+                    <div class="section-label" style="margin-bottom:.8rem;">// Next trip announcement</div>
+                    <p style="font-size:.85rem; color:#666; line-height:1.7;">
+                        The top voted destination with the most feasible logistics gets
+                        picked for our next trip. Announcement goes out via WhatsApp and
+                        Instagram. Stay tuned.
+                    </p>
+                    <a
+                        href="https://wa.me/254729270813"
+                        target="_blank"
+                        style="display:inline-block; margin-top:1rem; font-family:'Space Mono',monospace; font-size:.65rem; color:var(--yellow); text-decoration:none; letter-spacing:2px; text-transform:uppercase; border-bottom:1px solid var(--yellow); padding-bottom:2px;"
+                    >
+                        Join WhatsApp Group →
+                    </a>
+                </div>
+
+            </div><!-- /suggest-info-side -->
+
+        </div><!-- /suggest-body -->
+
+        <footer>
+            <div class="footer-brand">
+                <a href="#" class="logo" onclick="showPage('home', null)">RO<span>VA</span></a>
+                <p>Party on the move. Kenya's student travel collective.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul>
+                    <li><a href="#" onclick="showPage('trips', null)">Upcoming Trips</a></li>
+                    <li><a href="#" onclick="showPage('past', null)">Past Trips</a></li>
+                    <li><a href="#" onclick="showPage('about', null)">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="https://wa.me/254729270813" target="_blank">WhatsApp</a></li>
+                    <li><a href="https://instagram.com/rova.ke" target="_blank">Instagram</a></li>
+                </ul>
+            </div>
+        </footer>
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2025 ROVA.</span>
+            <span class="footer-copy">Party on the move 🇰🇪</span>
+        </div>
+
+    </div><!-- /page-suggest -->
+
+
+    <!-- ================================================================
+         PAGE: ABOUT
+    ================================================================ -->
+    <div class="page" id="page-about">
+
+        <div class="about-hero">
+            <div class="about-hero-bg"></div>
+            <div class="section-label">// Our story</div>
+            <h1>WE ARE<br><span>ROVA</span></h1>
+            <p>
+                Two university students who were tired of the same Friday routine.
+                So we hired a van, called our friends, and went somewhere new.
+                That was the beginning.
+            </p>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-col">
+                <h3>The Mission</h3>
+                <p>
+                    University life is short. The memories you make outside your campus —
+                    in new places, with new energy — are the ones that last. ROVA exists
+                    to make those experiences accessible, affordable, and unforgettable
+                    for every Kenyan student.
+                </p>
+            </div>
+            <div class="about-col">
+                <h3>How We Do It</h3>
+                <p>
+                    We handle everything. The van. The driver. The venue. The entry.
+                    You just pay one flat price via M-Pesa and show up at the meetpoint.
+                    No logistics headaches. No surprises. Every trip is fully planned
+                    and safety-first.
+                </p>
+            </div>
+        </div>
+
+        <div class="team-section">
+            <div class="section-label">// The crew</div>
+            <h2>Who's Behind ROVA</h2>
+            <div class="team-grid">
+
+                <div class="team-card">
+                    <img
+                        class="team-photo"
+                        src="/image/20240819_064618.jpg"
+                        alt="Co-Founder"
+                    />
+                    <div class="team-name">CO-FOUNDER</div>
+                    <div class="team-role">Operations & Logistics</div>
+                    <div class="team-bio">
+                        The one who calls the van guy, confirms the venue,
+                        and makes sure nobody gets left behind.
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <img
+                        class="team-photo"
+                        src="/image/20250719_223448.jpg"
+                        alt="Co-Founder"
+                    />
+                    <div class="team-name">CO-FOUNDER</div>
+                    <div class="team-role">Marketing & Community</div>
+                    <div class="team-bio">
+                        Runs the WhatsApp groups, manages the Instagram,
+                        and makes sure everyone knows where we're headed next.
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <img
+                        class="team-photo"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHhAzpHwiCdqC0iArwL3Zj5WtvUXzZS8nSPg&s"
+                        alt="Driver"
+                    />
+                    <div class="team-name">THE DRIVER</div>
+                    <div class="team-role">Safety & Road Captain</div>
+                    <div class="team-bio">
+                        Always sober. Always reliable. Knows every road
+                        between here and wherever we're going.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="values-section">
+            <div class="section-label">// What we stand for</div>
+            <h2>Our Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">🛡️</div>
+                    <div class="value-title">Safety First</div>
+                    <div class="value-desc">
+                        Sober driver every time. Fixed return times. No one gets left behind. Ever.
+                    </div>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">💸</div>
+                    <div class="value-title">Student Pricing</div>
+                    <div class="value-desc">
+                        We know the budget. Everything priced for students —
+                        no hidden costs, one flat M-Pesa payment.
+                    </div>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🎯</div>
+                    <div class="value-title">Curated Experiences</div>
+                    <div class="value-desc">
+                        We don't just book a van. We find the right venue,
+                        the right night, the right energy.
+                    </div>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <div class="value-title">Community Driven</div>
+                    <div class="value-desc">
+                        You vote on destinations. You suggest spots.
+                        This is your collective as much as ours.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-brand">
+                <a href="#" class="logo" onclick="showPage('home', null)">RO<span>VA</span></a>
+                <p>Party on the move. Kenya's student travel collective.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul>
+                    <li><a href="#" onclick="showPage('trips', null)">Upcoming Trips</a></li>
+                    <li><a href="#" onclick="showPage('past', null)">Past Trips</a></li>
+                    <li><a href="#" onclick="showPage('suggest', null)">Suggest</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="https://wa.me/254729270813" target="_blank">WhatsApp</a></li>
+                    <li><a href="https://instagram.com/rova.ke" target="_blank">Instagram</a></li>
+                </ul>
+            </div>
+        </footer>
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2025 ROVA.</span>
+            <span class="footer-copy">Party on the move 🇰🇪</span>
+        </div>
+
+    </div><!-- /page-about -->
+
+
+    <!-- ================================================================
+         PAGE: CONTACT
+    ================================================================ -->
+    <div class="page" id="page-contact">
+
+        <div class="contact-hero">
+            <div class="section-label">// Get in touch</div>
+            <h1>CONTACT<br><span style="color:var(--yellow)">ROVA</span></h1>
+            <p style="color:#666; font-size:.9rem; margin-top:.8rem;">
+                Questions about a trip? Partnership ideas? Just say hi.
+            </p>
+        </div>
+
+        <div class="contact-body">
+
+            <!-- Form Side -->
+            <div class="contact-form-side">
+                <div class="section-label" style="margin-bottom:1.5rem;">// Send a message</div>
+                <form onsubmit="handleContact(event)">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" placeholder="Full name" required />
+                        </div>
+                        <div class="form-group">
+                            <label>University</label>
+                            <input type="text" placeholder="Your uni" />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email / Phone</label>
+                        <input type="text" placeholder="email or 07xx..." required />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <select>
+                            <option>Trip Enquiry</option>
+                            <option>Partnership / Collaboration</option>
+                            <option>Venue Suggestion</option>
+                            <option>Feedback</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Tell us what's on your mind..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary" id="contact-btn">
+                        Send Message →
+                    </button>
+
+                </form>
+            </div>
+
+            <!-- Info Side -->
+            <div class="contact-info-side">
+                <div class="section-label" style="margin-bottom:1.5rem;">// Find us here</div>
+
+                <div class="contact-channel">
+                    <div class="channel-icon">📱</div>
+                    <div>
+                        <div class="channel-label">WhatsApp</div>
+                        <div class="channel-val">
+                            <a href="https://wa.me/254729270813" target="_blank">+254 729 270 813</a>
+                        </div>
+                        <div class="channel-note">Fastest response. Usually reply within the hour.</div>
+                    </div>
+                </div>
+
+                <div class="contact-channel">
+                    <div class="channel-icon">📸</div>
+                    <div>
+                        <div class="channel-label">Instagram</div>
+                        <div class="channel-val">
+                            <a href="https://instagram.com/rova.ke" target="_blank">@rova.ke</a>
+                        </div>
+                        <div class="channel-note">Trip announcements, photos, and community updates.</div>
+                    </div>
+                </div>
+
+                <div class="contact-channel">
+                    <div class="channel-icon">🎓</div>
+                    <div>
+                        <div class="channel-label">Based at</div>
+                        <div class="channel-val">Kenya</div>
+                        <div class="channel-note">Serving students across all Kenyan universities.</div>
+                    </div>
+                </div>
+
+                <div style="margin-top:2rem;">
+                    <div class="section-label" style="margin-bottom:1rem;">// Follow us</div>
+                    <div class="social-row">
+                        <a href="https://wa.me/254729270813" target="_blank" class="social-btn" title="WhatsApp">💬</a>
+                        <a href="https://instagram.com/rova.ke" target="_blank" class="social-btn" title="Instagram">📸</a>
+                    </div>
+                </div>
+
+                <div style="margin-top:2.5rem; padding:1.5rem; background:var(--gray2); border:1px solid var(--border);">
+                    <div class="section-label" style="margin-bottom:.6rem;">// Response time</div>
+                    <p style="font-size:.82rem; color:#666; line-height:1.7;">
+                        We're a small team — WhatsApp is always your fastest option.
+                        For trip bookings, reach out at least 48 hours before the departure date.
+                    </p>
+                </div>
+
+            </div><!-- /contact-info-side -->
+
+        </div><!-- /contact-body -->
+
+        <footer>
+            <div class="footer-brand">
+                <a href="#" class="logo" onclick="showPage('home', null)">RO<span>VA</span></a>
+                <p>Party on the move. Kenya's student travel collective.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul>
+                    <li><a href="#" onclick="showPage('trips', null)">Upcoming Trips</a></li>
+                    <li><a href="#" onclick="showPage('past', null)">Past Trips</a></li>
+                    <li><a href="#" onclick="showPage('about', null)">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="https://wa.me/254729270813" target="_blank">WhatsApp</a></li>
+                    <li><a href="https://instagram.com/rova.ke" target="_blank">Instagram</a></li>
+                </ul>
+            </div>
+        </footer>
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2025 ROVA.</span>
+            <span class="footer-copy">Party on the move 🇰🇪</span>
+        </div>
+
+    </div><!-- /page-contact -->
+
+
+    <!-- ================================================================
+         TRIP DETAIL MODAL
+    ================================================================ -->
+    <div class="modal-overlay" id="trip-modal">
+        <div class="modal" id="modal-content">
+
+            <button class="modal-close" onclick="closeModal()">✕</button>
+
+            <img class="modal-hero-img" id="modal-img" src="" alt="" />
+
+            <div class="modal-body">
+                <div class="modal-tag"   id="modal-tag"></div>
+                <div class="modal-title" id="modal-title"></div>
+
+                <div class="modal-dates-row" id="modal-dates"></div>
+
+                <div class="modal-included">
+                    <h4>What's Included</h4>
+                    <div class="included-items" id="modal-included"></div>
+                </div>
+
+                <div class="modal-desc" id="modal-desc"></div>
+
+                <div class="modal-booking">
+                    <div class="modal-price-block">
+                        <div class="price"      id="modal-price"></div>
+                        <div class="price-note">per person · all inclusive</div>
+                        <div class="modal-seats-left" id="modal-seats"></div>
+                    </div>
+                    <div class="modal-book-actions" id="modal-actions"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- ================================================================
+         NOTIFY MODAL
+    ================================================================ -->
+    <div class="notify-modal" id="notify-modal">
+        <div class="notify-box">
+            <button class="modal-close" onclick="closeNotify()" style="position:absolute;top:1rem;right:1rem;">✕</button>
+            <h3>NOTIFY ME</h3>
+            <p>We'll hit you up on WhatsApp the moment a new trip to this destination drops.</p>
+            <div class="notify-input-row">
+                <input type="text" placeholder="Your WhatsApp number (07xx...)" />
+                <button class="btn-primary" onclick="handleNotify(this)">Notify Me</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ── WhatsApp Float Button ───────────────────────────── -->
+    <a href="https://wa.me/254729270813" target="_blank" class="wa-float" title="Chat on WhatsApp">
+        💬
+    </a>
+
+
+    <!-- ── Scripts ────────────────────────────────────────── -->
+    <script src="script.js"></script>
+
+</body>
+</html>
